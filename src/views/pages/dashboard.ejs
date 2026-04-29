@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="/css/style.css">
+
+<div class="container">
+  <div class="card">
+    <h1>Dashboard</h1>
+
+    <p style="text-align:center;">
+      <a href="/create-post">+ Create Post</a>
+    </p>
+
+<ul>
+  <% posts.forEach(p => { %>
+    <li>
+      <strong><%= p.title %></strong><br>
+      <span><%= p.content %></span><br>
+
+      <a href="/api/posts/delete/<%= p._id %>" style="color:red;">
+        Delete
+      </a>
+    </li>
+  <% }) %>
+</ul>
+  </div>
+</div>
