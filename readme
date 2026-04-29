@@ -1,0 +1,224 @@
+# 🚀 DevConnect API
+
+A full-stack **developer blog platform** built using Node.js, Express, MongoDB, and EJS with JWT-based authentication.
+
+---
+
+## 🎯 Objective
+
+This project is designed to build a complete backend + frontend system while learning how real-world applications are structured and developed.
+
+It focuses on:
+
+* Backend architecture
+* Authentication systems
+* REST API design
+* Server-side rendering (EJS)
+
+---
+
+## 🧠 What This Project Covers
+
+* JWT Authentication (Login/Register)
+* Password hashing using bcrypt
+* RESTful API design
+* MongoDB schema design using Mongoose
+* MVC architecture
+* Middleware-based route protection
+* EJS-based frontend (SSR)
+
+---
+
+## ⚙️ Tech Stack
+
+* Node.js
+* Express.js
+* MongoDB
+* Mongoose
+* EJS (Server-side rendering)
+* JWT (Authentication)
+* bcrypt (Password hashing)
+
+---
+
+## 📦 Features
+
+### 🔐 Authentication
+
+* User Registration
+* User Login
+* Password hashing
+* JWT-based authentication
+* Protected routes using middleware
+
+---
+
+### 👤 User System
+
+* Create user
+* Login user
+
+---
+
+### 📝 Blog System
+
+* Create post
+* View all posts
+* Delete post
+
+---
+
+### 🖥️ Frontend (EJS)
+
+* Register page
+* Login page
+* Dashboard page
+* Create post page
+
+---
+
+## 🏗️ Project Structure
+
+```
+src/
+│
+├── config/        # Database connection
+├── controllers/   # Business logic
+├── models/        # Mongoose schemas
+├── routes/        # API routes
+├── middleware/    # Authentication middleware
+├── views/         # EJS templates
+├── public/        # Static files (CSS)
+├── app.js         # Express app setup
+└── server.js      # Server start
+```
+
+---
+
+## 🔄 Application Flow
+
+1. User registers
+2. Password is hashed using bcrypt
+3. User logs in
+4. JWT token is generated
+5. Token is stored in cookies
+6. Middleware verifies token
+7. User can create/view/delete posts
+8. Posts are rendered using EJS
+
+---
+
+## 🔐 Authentication Flow
+
+* JWT token is generated on login
+* Stored in cookies
+* Sent automatically with each request
+* Verified using middleware
+* User data attached to `req.user`
+
+---
+
+## 📡 API Endpoints
+
+### Auth Routes
+
+* `POST /register` → Register user
+* `POST /login` → Login user
+
+---
+
+### Post Routes
+
+* `GET /dashboard` → View all posts
+* `POST /create` → Create post
+* `GET /delete/:id` → Delete post
+
+---
+
+## 🚀 How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/devconnect-api.git
+cd devconnect-api
+```
+
+---
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 3. Setup environment variables
+
+Create a `.env` file:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection
+JWT_SECRET=your_secret_key
+```
+
+---
+
+### 4. Run the server
+
+```bash
+npm start
+```
+
+---
+
+### 5. Open in browser
+
+```
+http://localhost:5000
+```
+
+---
+
+## ⚠️ Important Notes
+
+* Passwords are hashed before storing
+* JWT is used for stateless authentication
+* node_modules is ignored using `.gitignore`
+* Only authenticated users can access dashboard
+
+---
+
+## 🧠 Key Concepts Demonstrated
+
+* MVC Architecture
+* Authentication vs Authorization
+* Middleware usage
+* Database relationships (User ↔ Post)
+* Server-side rendering (SSR)
+
+---
+
+## 🏁 Future Improvements
+
+* Edit post feature
+* Like / comment system
+* Pagination
+* Better UI
+* Error handling improvements
+
+---
+
+## 📌 Author
+
+**Abhay**
+
+---
+
+## ⭐ Final Note
+
+This project is built to understand **real-world backend development**, not just to implement features.
+
+> “Focus on understanding the flow, not just writing code.”
